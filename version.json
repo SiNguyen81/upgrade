@@ -1,6 +1,6 @@
 {
-    "version": "26.09.07 119",
-    "min_required_version": "26.09.07 119",
+    "version": "26.09.07 120",
+    "min_required_version": "26.09.07 120",
     "download_url": "https:\/\/raw.githubusercontent.com\/SiNguyen81\/upgrade\/main\/version.json",
     "release_notes": "Cập nhật qua ứng dụng WMS.",
     "variablecatchweight": "999000,559066*16,211021*25"
